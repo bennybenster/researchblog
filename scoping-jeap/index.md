@@ -81,10 +81,11 @@ After the piloting I made a number of major decisions. Firstly, due to the amoun
 
 | Field(s) | RQ |  Rationale and Notes |
 |-|-|-----|
-|Framework(s) named|RQ2|In the pilot, I found studies that didn't necessarily name an epistemology or methodology in those terms, but which still had organising design principles. Examples included a paper organised around Complex Dynamic Systems Theory (CDST) and papers that used taxonomies or coding frameworks previously developed. I decided the term 'frameworks' could capture such declarations. This observation also led to a slight rewrite of RQ2.     |
-|Coherence|RQ2|I realised that I wanted to take notes around conceptual coherence. I wondered, for example, if I might find further examples that supported Riazi et al.'s [-@riaziTrustworthinessL2Writing2023] findings. That is, do some interpretive studies use warrants of quality more commonly associated with quantitative research methods?  |
-|Data Window|RQ3|Considering time to be a resource, I realised that some studies had many years of data collection, which could have an impact on how feasible a study might be to complete.|
-|Received & Accepted  |RQ3|Again, considering time to be a resource, I noticed that some articles were accepted after a relatively short window from submission, where some took years to be accepted. |
+|Named frameworks|RQ2|In the pilot, I found studies that didn't necessarily name an epistemology or methodology in those terms, but which still had organising design principles. Examples included a paper organised around Complex Dynamic Systems Theory (CDST) and papers that used taxonomies or coding frameworks previously developed. I decided the term 'frameworks' could capture such declarations. This observation also led to a slight rewrite of RQ2.     |
+|Conceptual alignment|RQ2|I realised that I wanted to take notes around conceptual coherence. I wondered, for example, if I might find further examples that supported Riazi et al.'s [-@riaziTrustworthinessL2Writing2023] findings. That is, do some interpretive studies use warrants of quality more commonly associated with quantitative research methods?  |
+|Data window|RQ3|Considering time to be a resource, I realised that some studies had many years of data collection, which could have an impact on how feasible a study might be to complete.|
+|Received & accepted|RQ3|Again, considering time to be a resource, I noticed that some articles were accepted after a relatively short window from submission, where some took years to be accepted. |
+|Coded on; Confidence|Record|This is to keep an audit trail. |
 
 Following this instrument development process, and following best practice as outlined in @chongSynthesisMethodsReporting2025 [p. 25] I decided to register my protocol with the International Database of Education Systematic Reviews. The final extraction form is reproduced on my ['protocol' page](./protocol.html) along with other details relevant to protocol registration. 
 
