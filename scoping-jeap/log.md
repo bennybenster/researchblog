@@ -2,7 +2,7 @@
 title: "Research Log"
 description: "Notes in progress."
 date: 2026-09-10
-date-modified: 2026-09-24
+date-modified: 2026-12-17
 ---
 ## 10th September 2026
 I considered a few different kinds of review for this project. I thought scoping was the most appropriate because of the mixed genres / paradigms and for the 'quick map' and 'reconnaissance' approach. It was kind of the closest fit rather than a perfect fit. One option I considered was a 'methods' or 'methodology' review, but ultimately I scrapped that because I think they are linked to appraising methods. This doesn't appraise methods and @arkseyScopingStudiesMethodological2005 [] are clear that scoping reviews don't attempt to do so. 
@@ -40,7 +40,7 @@ To:
     a. How often do items name their epistemology, their methodology, or theoretical frameworks?
     b. Which are named, and how often?
 
-## 12th December 2026
+## 17th December 2026
 As this is not my primary project, I needed to pause work on this briefly in term one. Over the last week, I have been working on my protocol form for IDESR. I am unsure quite what IDESR will make of a proposal where I sidestep many of the questions. While I do understand that there are qualitative systematic reviews, I do sort of feel like a lot of the 'markers of quality' are working against an interpretive or naturalistic inquiry. I have tried to explain my approach as best I can in filling in the form. 
 
 I met with my supervisor again, who thinks the project continues to be interesting. One thought he mentioned that I was unsure if I have made clear on these pages, is that I am manually (and slowly) extracting items using the forms. This involves reading and attempting to understand every item published. He described this as immersing oneself in a year's worth of scholarship or something similar. I feel this idea of slow scholarship might be refreshing to some readers in a time when Generative AI tools are offering to find all our findings for us in systematic reviews.
