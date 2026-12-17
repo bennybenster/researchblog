@@ -175,11 +175,22 @@
     ]
   },
   {
+    "objectID": "scoping-jeap/tools/coding_tool_description.html#what-it-is-not",
+    "href": "scoping-jeap/tools/coding_tool_description.html#what-it-is-not",
+    "title": "Extraction form tool",
+    "section": "What it is not",
+    "text": "What it is not\nI have used Generative AI to help me develop a tool to store open-ended commentary as I read articles and other publications relevant to the study. I am emphatically not using Generative AI tools to summarise or extract data for me. The purpose of this project is to encourage (in myself) an extended engagement with the literature at the heart of this study.",
+    "crumbs": [
+      "Home",
+      "Extraction form tool"
+    ]
+  },
+  {
     "objectID": "scoping-jeap/tools/coding_tool_description.html#using-it",
     "href": "scoping-jeap/tools/coding_tool_description.html#using-it",
     "title": "Extraction form tool",
     "section": "Using it",
-    "text": "Using it\nExport a collection from Zotero as CSV. Open the tool, click Open CSV… and select the file. The tool maps Zotero’s column names to its own, discards the columns it doesn’t need and adds any extraction fields that are missing.\nNothing is transmitted anywhere. The file is read and written locally through the browser and the page makes no network requests.\nIt is added here ‘as is’ as part of working towards a transparent process. Anyone could, if they wanted to develop something similar, download the html file and edit the field definitions to suit their own extraction project.",
+    "text": "Using it\nExport a collection from Zotero as CSV. Open the tool, click Open CSV… and select the file. The tool maps Zotero’s column names to its own, discards the columns it doesn’t need and adds any extraction fields that are missing.\nNothing is transmitted anywhere. The file is read and written locally through the browser and the page makes no network requests. It is added here ‘as is’ as part of working towards a transparent process.",
     "crumbs": [
       "Home",
       "Extraction form tool"
