@@ -27,6 +27,7 @@ website:
       contents:
         - scoping-jeap/index.md
         - scoping-jeap/log.md
+        - scoping-jeap/extraction_form.md
         - scoping-jeap/protocol.md
         - scoping-jeap/tools/coding_tool_description.md
 

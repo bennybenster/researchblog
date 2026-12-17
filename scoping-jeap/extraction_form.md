@@ -12,13 +12,13 @@ This is a summary of the current extraction form.
 - DOI
 - Volume
 
-## RQ1 — what was published
+## RQ1 - What was published
 
 - Genre
 - Contribution claimed
 - Contribution - evidence and location
 
-## RQ2 — how the approach is described
+## RQ2 - How the approach is described
 
 - Named epistemologies
 - Named methodologies
@@ -27,7 +27,7 @@ This is a summary of the current extraction form.
 - Notes and inferences
 - Approach - evidence and location
 
-## RQ3 — cost to produce
+## RQ3 - Cost to produce
 
 - Data window
 - Received
