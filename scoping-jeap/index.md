@@ -87,7 +87,10 @@ After the piloting I made a number of major decisions. Firstly, due to the amoun
 |Received & accepted|RQ3|Again, considering time to be a resource, I noticed that some articles were accepted after a relatively short window from submission, where some took years to be accepted. |
 |Coded on; Confidence|Record|This is to keep an audit trail. |
 
-Following this instrument development process, and following best practice as outlined in @chongSynthesisMethodsReporting2025 [p. 25] I decided to register my protocol with the International Database of Education Systematic Reviews. The final extraction form is reproduced on my ['protocol' page](./protocol.html) along with other details relevant to protocol registration. 
+Following this instrument development process, and following best practice as outlined in @chongSynthesisMethodsReporting2025 [p. 25] I decided to register my protocol with the International Database of Education Systematic Reviews. The [protocol page](./protocol.html) reproduces this registration information. There is a page summarising the [current extraction form](./extraction_form), and there is also a dedicated page outlining the software details for the [extraction tool](./tools/coding_tool_description.html).
+
+### And, so it begins… 
+The next stage is simply to do the coding. As the extraction form data holds abstracts and information that might amount to 'publishing' JEAP data, I am not adding my coding files - in progress - to the public repository. However, to ensure a complete audit trail, this is being kept in a private repository. 
 
 ## References
 ::: {#refs}
