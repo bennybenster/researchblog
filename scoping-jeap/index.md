@@ -6,11 +6,27 @@ date-modified: 2026-12-17
 ---
 
 ## Introducing the Project
-This is a space to record progress in a scoping review I am working on as a way to better make sense of what kinds of research have been published in the Journal of EAP (JEAP). I am conducting this review partly because of the need to publish as an aspect of my doctoral studies. That is, a review of JEAP published articles makes sense for a doctoral student attempting to become a member of this practitioner community by contributing to the research pool. Doing so might provide direction and inspiration for my next project. I think this research could also be potentially interesting for practitioners in a similar position wishing to conduct independent unfunded research with the potential to publish in JEAP. One point here is that genre analysis and writing guides have helped us develop a strong understanding of the styles and format that tend to characterise publications in our field, but there is less guidance on what epistemological and methodological approaches tend to get published. That is, there is guidance on how to write, but not necessarily what to research. 
+This is a space to record progress in a scoping review I am working on as a way to better make sense of what kinds of research have been published in the Journal of EAP (JEAP). This is an exploratory and developmental project in that I am engaging with on my own terms to help me better understand how to contribute to the field. 
 
-One inspiration for the project work is the article "The contexts, theoretical and methodological orientation of EAP research: Evidence from empirical articles published in the Journal of English for Academic Purposes" [@riaziContextsTheoreticalMethodological2020]. I noticed, however, that the focus on 'the empirical' left other types of content uncounted. Also, having recently completed a Reflexive Thematic Analysis project based on methods discussed in @braunThematicAnalysisPractical2022 [], I have found myself wondering whether there is a predominance of positivist, rather than interpretive, research within published articles. And, of course, one way to find out what kind of publications are published in JEAP is to conduct my own analysis. 
+A key motivation for this project here is a personal observation that genre analysis and writing guides have helped us to develop an understanding of the styles and formats that tend to characterise publications in our field, but there is less guidance on what epistemological and methodological approaches tend to get published. That is, there is guidance on how to write, but not necessarily what to research. 
+
+An inspiration for the project work is an article by @riaziContextsTheoreticalMethodological2020, which reviewed empirical articles in JEAP between 2002 and 2019 with some interesting key findings. Dividing their review into two periods, the authors noted a "sharp proportional drop" in research with a "qualitative orientation" in the later years of the research compared to earlier years [@riaziContextsTheoreticalMethodological2020, p. 11]. Another identified trend was in terms of sole authors. While papers with only one author accounted for 55% of publications overall, the authors noted that this number appeared to be falling as multiple and co-authorship grew. I do wonder if anything has changed or these trends have continued. 
+
+<!--
+[WIP]
+The drop in qualitatively oriented work is particularly interesting to me as someone who has recently completed a reflexive Thematic Analysis project based on methods discussed in @braunThematicAnalysisPractical2022, which which set out clear arguments for interpretive, fully qualitative research with researcher identity, subjectivity and engagement seen as resources. A seperate review 
+
+I do have a number of strong personal motivations for engaging in this project. A review of JEAP published articles makes sense for a doctoral student attempting to become a member of this practitioner community. If I can better understand the range of approaches to research that JEAP publish, it might provide direction and inspiration for future projects. I also think that my exploratory approach to research, as well as my findings, could interest practitioners in a similar position. Especially those interested in conducting independent unfunded research and perhaps publish in the field. 
+
+
+For example, @riaziContextsTheoreticalMethodological2020 describe the most common type of research article as single-authored and "based on genre theory", but also noted a slight decline in the proportion of genre theory articles in the second part of their analysis compared to the first. The authors chose to focus on empirical research articles, and I also wondered if widening this to other publications, such as editorials, reviews and so on, would add anything interesting. 
+
+. I have found myself wondering if published research in our field is generally accepting of such work, or whether there is a predominance of positivist contributions. This is certainly one way to find out!
 
 Finally, as a practitioner-researcher with a full-time job, doctoral studies, and the desire to be a fully engaged parent to my young child, I sometimes find myself asking how others find time to complete high quality research. Are there barriers for entry into the conversation based around access to research resources? What kinds of research might be feasible for myself or similar individuals in my position?
+
+-->
+
 
 ### Research Questions
 The review aims to investigate what kinds of work appear in JEAP, using which research approaches, and at what cost to produce. I am interested in who is able to participate in the field's published conversation. 
