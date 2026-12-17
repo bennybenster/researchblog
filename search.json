@@ -84,42 +84,66 @@
     "href": "scoping-jeap/extraction_form.html",
     "title": "Extraction Form",
     "section": "",
-    "text": "This is a summary of the current extraction form."
+    "text": "This is a summary of the current extraction form.",
+    "crumbs": [
+      "Home",
+      "Extraction Form"
+    ]
   },
   {
     "objectID": "scoping-jeap/extraction_form.html#identification",
     "href": "scoping-jeap/extraction_form.html#identification",
     "title": "Extraction Form",
     "section": "Identification",
-    "text": "Identification\n\nTitle\nDOI\nVolume"
+    "text": "Identification\n\nTitle\nDOI\nVolume",
+    "crumbs": [
+      "Home",
+      "Extraction Form"
+    ]
   },
   {
-    "objectID": "scoping-jeap/extraction_form.html#rq1-what-was-published",
-    "href": "scoping-jeap/extraction_form.html#rq1-what-was-published",
+    "objectID": "scoping-jeap/extraction_form.html#rq1---what-was-published",
+    "href": "scoping-jeap/extraction_form.html#rq1---what-was-published",
     "title": "Extraction Form",
-    "section": "RQ1 — what was published",
-    "text": "RQ1 — what was published\n\nGenre\nContribution claimed\nContribution - evidence and location"
+    "section": "RQ1 - What was published",
+    "text": "RQ1 - What was published\n\nGenre\nContribution claimed\nContribution - evidence and location",
+    "crumbs": [
+      "Home",
+      "Extraction Form"
+    ]
   },
   {
-    "objectID": "scoping-jeap/extraction_form.html#rq2-how-the-approach-is-described",
-    "href": "scoping-jeap/extraction_form.html#rq2-how-the-approach-is-described",
+    "objectID": "scoping-jeap/extraction_form.html#rq2---how-the-approach-is-described",
+    "href": "scoping-jeap/extraction_form.html#rq2---how-the-approach-is-described",
     "title": "Extraction Form",
-    "section": "RQ2 — how the approach is described",
-    "text": "RQ2 — how the approach is described\n\nNamed epistemologies\nNamed methodologies\nNamed frameworks\nConceptual alignment\nNotes and inferences\nApproach - evidence and location"
+    "section": "RQ2 - How the approach is described",
+    "text": "RQ2 - How the approach is described\n\nNamed epistemologies\nNamed methodologies\nNamed frameworks\nConceptual alignment\nNotes and inferences\nApproach - evidence and location",
+    "crumbs": [
+      "Home",
+      "Extraction Form"
+    ]
   },
   {
-    "objectID": "scoping-jeap/extraction_form.html#rq3-cost-to-produce",
-    "href": "scoping-jeap/extraction_form.html#rq3-cost-to-produce",
+    "objectID": "scoping-jeap/extraction_form.html#rq3---cost-to-produce",
+    "href": "scoping-jeap/extraction_form.html#rq3---cost-to-produce",
     "title": "Extraction Form",
-    "section": "RQ3 — cost to produce",
-    "text": "RQ3 — cost to produce\n\nData window\nReceived\nAccepted\nAuthor count\nAdditional labour - what and where\nFunding - source and award, where declared\nOpen access (yes / no)\nSites\nData source\nParticipants\nSpecialist needs\nAdditional comments on resources"
+    "section": "RQ3 - Cost to produce",
+    "text": "RQ3 - Cost to produce\n\nData window\nReceived\nAccepted\nAuthor count\nAdditional labour - what and where\nFunding - source and award, where declared\nOpen access (yes / no)\nSites\nData source\nParticipants\nSpecialist needs\nAdditional comments on resources",
+    "crumbs": [
+      "Home",
+      "Extraction Form"
+    ]
   },
   {
     "objectID": "scoping-jeap/extraction_form.html#record",
     "href": "scoping-jeap/extraction_form.html#record",
     "title": "Extraction Form",
     "section": "Record",
-    "text": "Record\n\nCoded on\nConfidence (high / medium / low)\nNotes"
+    "text": "Record\n\nCoded on\nConfidence (high / medium / low)\nNotes",
+    "crumbs": [
+      "Home",
+      "Extraction Form"
+    ]
   },
   {
     "objectID": "about.html",
@@ -133,7 +157,7 @@
     "href": "scoping-jeap/tools/coding_tool_description.html",
     "title": "Extraction form tool",
     "section": "",
-    "text": "The extraction form on the main page describes what is recorded for each item and why. This page briefly describes the html tool I used to support the extraction process.",
+    "text": "This page briefly describes the html tool I used to support the extraction process. Elsewhere, there is a summary of the extraction form, as well as a more detailed explanation on the main page for this project.",
     "crumbs": [
       "Home",
       "Extraction form tool"
