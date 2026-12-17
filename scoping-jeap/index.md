@@ -2,7 +2,7 @@
 title: "Scoping JEAP, 2025"
 description: "A scoping review of publication patterns and research feasibility in JEAP, 2025"
 date: 2026-09-07
-date-modified: 2026-09-24
+date-modified: 2026-12-17
 ---
 
 ## Introducing the Project

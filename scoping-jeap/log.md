@@ -41,14 +41,13 @@ To:
     b. Which are named, and how often?
 
 ## 17th December 2026
-As this is not my primary project, I needed to pause work on this briefly in term one. Over the last week, I have been working on my protocol form for IDESR. I am unsure quite what IDESR will make of a proposal where I sidestep many of the questions. While I do understand that there are qualitative systematic reviews, I do sort of feel like a lot of the 'markers of quality' are working against an interpretive or naturalistic inquiry. I have tried to explain my approach as best I can in filling in the form. 
+As this is not my primary project, I needed to pause work on this briefly in term one. Over the last week, I have been working on my protocol form for IDESR. I am unsure quite what IDESR will make of a proposal where I sidestep a few of the questions. I understand that there are qualitative systematic reviews, but I do sort of feel like my interpretive exploratory approach, much as I have tried to make it transparent, is a bit 'out there'. This may be partly because common 'markers of quality' in systematic reviews are in tentions with this approach. 
 
-I met with my supervisor again, who thinks the project continues to be interesting. One thought he mentioned that I was unsure if I have made clear on these pages, is that I am manually (and slowly) extracting items using the forms. This involves reading and attempting to understand every item published. He described this as immersing oneself in a year's worth of scholarship or something similar. I feel this idea of slow scholarship might be refreshing to some readers in a time when Generative AI tools are offering to find all our findings for us in systematic reviews.
+Earlier in the week, I met with my supervisor. One thought he mentioned that I was unsure if I have made clear on these pages, is that I am manually (and slowly) extracting items with the help of the tool. This involves reading and attempting to understand every item published. He described this as immersing oneself in a year's worth of scholarship or something similar. I feel this idea of slow scholarship might be refreshing to some readers in a time when Generative AI tools are offering to find all our findings for us in systematic reviews.
 
 However, talking of slow, I have also realised (as seems to be a pattern with research I attempt) that a short three-month window was too short a time to devote to this project. In completing the protocol form, I decided to put the project end date as the day before the BALEAP biannual conference. I decided I would put in a conference proposal and see if this work has any wider interest with my peers in the wider community. 
 
-However, before I can do that, I need to finish the protocol page!
-
+After completing the IDESR submission today, I added a summary of the [extraction form](./extraction_form.html). 
 
 ## References
 ::: {#refs}

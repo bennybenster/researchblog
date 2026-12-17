@@ -2,7 +2,7 @@
 title: "Extraction form tool"
 description: "A browser form for recording extracted data, written with the help of Generative AI."
 date: 2026-09-24
-date-modified: 2026-09-24
+date-modified: 2026-12-17
 ---
 
 This page briefly describes the [html tool](./coding_tool.html){target="_blank" rel="noopener"} I used to support the extraction process.
