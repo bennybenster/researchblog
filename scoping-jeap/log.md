@@ -16,8 +16,7 @@ I have decided to move from a stated year range (e.g. 2025 - 2026) to a Volume R
 
 To 'develop my instrument' / pilot the process, I plan to code a small number of 2023 papers. What I need to do now is write a section that explains why I have chosen to use an extraction form and 'finalise' extraction form options for a pilot. 
 
----
-Having completed the extraction form I can start coding. I have picked a 2023 volume at random and plan to code it in its entirety. 
+(Some time later!) Having completed the extraction form I can start coding. I have picked a 2023 volume at random and plan to code it in its entirety. 
 
 ## 24th September 2026
 I took a brief break from the project to visit Oslo with family. On my return I coded Volume 63 of JEAP, published May 2023. From this I have made a number of changes to the extraction form. I noticed that the submitted and accepted dates sometimes had large gaps that I felt was an interesting finding if time to publication is considered a resource. I also found that describing epistemology and methodology didn't capture research that used prior frameworks, so I added a 'framework' field. I have also added a section to allow me to take notes on conceptual coherence. As in the study by @riaziTrustworthinessL2Writing2023, I noticed a number of occasions where language used to warrant quantitative research (reliability, validity, objectivity) was being used for more interpretive work. I felt this was worth recording, although it perhaps stretches the RQs a little. 
@@ -40,6 +39,16 @@ To:
 2. How do published items describe their approach to research?
     a. How often do items name their epistemology, their methodology, or theoretical frameworks?
     b. Which are named, and how often?
+
+## 12th December 2026
+As this is not my primary project, I needed to pause work on this briefly in term one. Over the last week, I have been working on my protocol form for IDESR. I am unsure quite what IDESR will make of a proposal where I sidestep many of the questions. While I do understand that there are qualitative systematic reviews, I do sort of feel like a lot of the 'markers of quality' are working against an interpretive or naturalistic inquiry. I have tried to explain my approach as best I can in filling in the form. 
+
+I met with my supervisor again, who thinks the project continues to be interesting. One thought he mentioned that I was unsure if I have made clear on these pages, is that I am manually (and slowly) extracting items using the forms. This involves reading and attempting to understand every item published. He described this as immersing oneself in a year's worth of scholarship or something similar. I feel this idea of slow scholarship might be refreshing to some readers in a time when Generative AI tools are offering to find all our findings for us in systematic reviews.
+
+However, talking of slow, I have also realised (as seems to be a pattern with research I attempt) that a short three-month window was too short a time to devote to this project. In completing the protocol form, I decided to put the project end date as the day before the BALEAP biannual conference. I decided I would put in a conference proposal and see if this work has any wider interest with my peers in the wider community. 
+
+However, before I can do that, I need to finish the protocol page!
+
 
 ## References
 ::: {#refs}
