@@ -3,7 +3,7 @@ title: "Project Protocol"
 date: 2026-12-17
 modified: 2026-12-17
 ---
-This page is the protocol for the project that mirrors details submitted to [IDESR](https://idesr.org/). When (or if) the protocol is published on IDESR, I will update this page to link to it. 
+This page is the protocol for the project that mirrors details submitted to [IDESR](https://idesr.org/){target="\_blank"}. When (or if) the protocol is published on IDESR, I will update this page to link to it. 
 
 ## Amendments
 If it becomes necessary to amend the protocol as registered to IDESR, I will edit this page. Currently, there are no amendments.
