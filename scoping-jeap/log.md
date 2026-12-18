@@ -2,7 +2,7 @@
 title: "Research Log"
 description: "Notes in progress."
 date: 2026-09-10
-date-modified: 2026-12-17
+date-modified: 2026-12-18
 ---
 ## 10th September 2026
 I considered a few different kinds of review for this project. I thought scoping was the most appropriate because of the mixed genres / paradigms and for the 'quick map' and 'reconnaissance' approach. It was kind of the closest fit rather than a perfect fit. One option I considered was a 'methods' or 'methodology' review, but ultimately I scrapped that because I think they are linked to appraising methods. This doesn't appraise methods and @arkseyScopingStudiesMethodological2005 [] are clear that scoping reviews don't attempt to do so. 
@@ -48,6 +48,9 @@ Earlier in the week, I met with my supervisor. One thought he mentioned that I w
 However, talking of slow, I have also realised (as seems to be a pattern with research I attempt) that a short three-month window was too short a time to devote to this project. In completing the protocol form, I decided to put the project end date as the day before the BALEAP biannual conference. I decided I would put in a conference proposal and see if this work has any wider interest with my peers in the wider community. 
 
 After completing the IDESR submission today, I added a summary of the [extraction form](./extraction_form.html). 
+
+## 18th December 2026
+I submitted an abstract to the BALEAP biennial conference for April 2027. I have also neatened up the language around establishing trustworthiness. 
 
 ## References
 ::: {#refs}
